@@ -12,5 +12,5 @@ The scoping rules for Matlab are, the top on the path is read first, and then th
 8. Press the **Partititive kmenas** button 
 make sure that the folder you started Matlab from, you have write permissions on it, as pressing this button will create a folder with the current time stamp and put the results there.  You can change the current folder from within Matlab
 all system commands are run with ! prefix in Matlab
-9. To run PPP, select the **Partitive K Means ** drop down from the gui, then select the last on list **Partitive kmeans Supervised**
+9. To run PPP, select the **Partitive K Means** drop down from the gui, then select the last on list **Partitive kmeans Supervised**
 This will create another folder with the ppp results, notice it will run few VQ's on the Matlab command window and then plot the score at the end.
